@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="How many chapters before you decide to read just one more? Find out how long to stick with a title on GetsGood.">
+    <title>Books | GetsGood</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body id="top" data-page="books">
+    <a class="skip" href="#browse">Skip to titles</a>
+    <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="symbols" aria-hidden="true">
+        <symbol id="icon-index" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m16 8-2.5 5.5L8 16l2.5-5.5z"/></symbol>
+        <symbol id="icon-tv" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="15" rx="2.5"/><path d="m8 2 4 4 4-4"/></symbol>
+        <symbol id="icon-games" viewBox="0 0 24 24"><path d="M8.5 6h7c3 0 4.4 1.1 5.2 4.3l1.2 5.7c.8 4-2.8 5.1-4.8 2.7L15 16H9l-2.1 2.7c-2 2.4-5.6 1.3-4.8-2.7l1.2-5.7C4.1 7.1 5.5 6 8.5 6Z"/><path d="M6.1 11h4m-2-2v4m7.2-1h.1m2.3-2h.1"/></symbol>
+        <symbol id="icon-movies" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 3v18M17 3v18M3 12h18M3 7.5h4m10 0h4M3 16.5h4m10 0h4"/></symbol>
+        <symbol id="icon-books" viewBox="0 0 24 24"><path d="M12 6C8.7 3.5 5.2 3.6 2 4.6V19c3-1 6.5-1.3 10 1 3.5-2.3 7-2 10-1V4.6c-3.2-1-6.7-1.1-10 1.4ZM12 6v14"/></symbol>
+        <symbol id="icon-bookmark" viewBox="0 0 24 24"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4Z"/></symbol>
+        <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.25"/><path d="M12 6.5v6l3.5 2"/></symbol>
+        <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+        <symbol id="icon-next" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+        <symbol id="icon-pace" viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="17" r="2"/></symbol>
+        <symbol id="icon-sort" viewBox="0 0 24 24"><path d="M6 4v16m-4-4 4 4 4-4m3-11h9m-9 5h6m-6 5h3"/></symbol>
+        <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+        <symbol id="icon-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    </svg>
+
+    <header>
+        <div class="wrap bar">
+            <a class="brand" href="index.html" data-link="index">
+                <svg class="brand-mark" viewBox="0 0 40 44" aria-hidden="true">
+                    <path d="M15 3h10m-5 0v5m12 5 3-3" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+                    <circle cx="20" cy="25" r="15.6" fill="none" stroke="currentColor" stroke-width="3.8"/>
+                    <path d="M16 18.6q0-1.5 1.4-.7l10 6.1q1.5 1 0 2l-10 6.1q-1.4.8-1.4-.7Z" fill="currentColor"/>
+                </svg>
+                <span>Gets<b>Good</b></span>
+            </a>
+            <nav aria-label="Main navigation">
+                <a href="index.html" data-link="index"><svg class="icon" aria-hidden="true"><use href="#icon-index"></use></svg>Discover</a>
+                <a href="tv.html" data-link="tv"><svg class="icon" aria-hidden="true"><use href="#icon-tv"></use></svg>TV Shows</a>
+                <a href="games.html" data-link="games"><svg class="icon" aria-hidden="true"><use href="#icon-games"></use></svg>Games</a>
+                <a href="movies.html" data-link="movies"><svg class="icon" aria-hidden="true"><use href="#icon-movies"></use></svg>Movies</a>
+                <a href="books.html" data-link="books" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#icon-books"></use></svg>Books</a>
+            </nav>
+            <a class="my-list" id="list" href="index.html#list" data-link="list"><svg class="icon" aria-hidden="true"><use href="#icon-bookmark"></use></svg>My List <span id="total">0</span></a>
+        </div>
+    </header>
+
+    <main>
+        <div class="hero">
+            <div class="stack" aria-hidden="true"><img src="images/red-rising-book.jpg" alt=""><img src="images/dune-book.jpg" alt=""><img src="images/project-hail-mary-book.jpg" alt=""></div>
+            <div class="wrap intro">
+                <h1>Books</h1>
+                <p id="description">How many chapters before you decide to read just one more?</p>
+                <form role="search" id="search">
+                    <svg class="icon" aria-hidden="true"><use href="#icon-search"></use></svg>
+                    <input type="search" id="query" aria-label="Search titles, authors, or genres" placeholder="Search books by title or genre" autocomplete="off">
+                    <button class="primary" type="submit">Search</button>
+                </form>
+                
+            </div>
+        </div>
+
+        <section class="wrap" id="browse" aria-labelledby="heading">
+            <div class="controls">
+                <h2 id="heading" tabindex="-1"><span id="label">Browse titles</span> <span id="count">6</span></h2>
+                <div class="filters">
+                    <label>
+                        <svg class="icon" aria-hidden="true"><use href="#icon-pace"></use></svg>
+                        <select aria-label="Filter by pace" id="pace">
+                            <option value="all">All paces</option>
+                            <option value="quick">Quick starts</option>
+                            <option value="slow">Slow burns</option>
+                        </select>
+                        <svg class="icon" aria-hidden="true"><use href="#icon-chevron"></use></svg>
+                    </label>
+                    <label>
+                        <svg class="icon" aria-hidden="true"><use href="#icon-sort"></use></svg>
+                        <select aria-label="Sort titles" id="sort">
+                            <option value="featured">Featured</option>
+                            <option value="abc">Title A–Z</option>
+                            <option value="new">Newest</option>
+                            <option value="old">Oldest</option>
+                            <option value="fast">Fastest start</option>
+                        </select>
+                        <svg class="icon" aria-hidden="true"><use href="#icon-chevron"></use></svg>
+                    </label>
+                </div>
+            </div>
+            <p id="message" class="visually-hidden" role="status"></p>
+            <div id="catalog">
+            <article data-id="dune-book" data-type="books" data-year="1965" data-time="4"
+                     data-genre="Space Opera" data-author="Frank Herbert">
+                <div class="poster">
+                    <img src="images/dune-book.jpg" alt="Cover of Dune by Frank Herbert" width="300" height="450">
+                    <span class="estimate"><svg class="icon" aria-hidden="true"><use href="#icon-clock"></use></svg>Chapter 4</span>
+                </div>
+                <h3><button class="open-title" type="button" aria-haspopup="dialog">Dune</button></h3>
+                <p class="meta"><svg class="icon" aria-hidden="true"><use href="#icon-books"></use></svg>Book <span>·</span> 1965</p>
+                <button class="bookmark" type="button" aria-label="Save Dune to My List"><svg class="icon" aria-hidden="true"><use href="#icon-bookmark"></use></svg></button>
+                <p class="reason">Watch Paul practice with Gurney. A rule about how slowly you have to move a blade makes an ordinary training session surprisingly tense.</p>
+                <a class="credit" href="https://www.penguinrandomhouse.com/the-read-down/15-books-that-take-place-in-space/">Penguin Random House</a>
+            </article>
+
+            <article data-id="project-hail-mary-book" data-type="books" data-year="2021" data-time="2"
+                     data-genre="Hard Sci-Fi" data-author="Andy Weir">
+                <div class="poster">
+                    <img src="images/project-hail-mary-book.jpg" alt="Cover of Project Hail Mary by Andy Weir" width="292" height="450">
+                    <span class="estimate"><svg class="icon" aria-hidden="true"><use href="#icon-clock"></use></svg>Chapter 2</span>
+                </div>
+                <h3><button class="open-title" type="button" aria-haspopup="dialog">Project Hail Mary</button></h3>
+                <p class="meta"><svg class="icon" aria-hidden="true"><use href="#icon-books"></use></svg>Book <span>·</span> 2021</p>
+                <button class="bookmark" type="button" aria-label="Save Project Hail Mary to My List"><svg class="icon" aria-hidden="true"><use href="#icon-bookmark"></use></svg></button>
+                <p class="reason">The narrator can’t remember where he is, but he knows how to make a pendulum. Try guessing what the swing tells him before he works it out.</p>
+                <a class="credit" href="https://www.penguinrandomhouse.com/the-read-down/15-books-that-take-place-in-space/">Penguin Random House</a>
+            </article>
+
+            <article data-id="red-rising-book" data-type="books" data-year="2014" data-time="8"
+                     data-genre="Dystopian" data-author="Pierce Brown">
+                <div class="poster">
+                    <img src="images/red-rising-book.jpg" alt="Cover of Red Rising by Pierce Brown" width="299" height="450">
+                    <span class="estimate"><svg class="icon" aria-hidden="true"><use href="#icon-clock"></use></svg>Chapter 8</span>
+                </div>
+                <h3><button class="open-title" type="button" aria-haspopup="dialog">Red Rising</button></h3>
+                <p class="meta"><svg class="icon" aria-hidden="true"><use href="#icon-books"></use></svg>Book <span>·</span> 2014</p>
+                <button class="bookmark" type="button" aria-label="Save Red Rising to My List"><svg class="icon" aria-hidden="true"><use href="#icon-bookmark"></use></svg></button>
+                <p class="reason">Darrow has spent his whole life mining under Mars. A conversation with a man named Dancer gives him a reason to question what all that work is for.</p>
+                <a class="credit" href="https://www.penguinrandomhouse.com/the-read-down/15-books-that-take-place-in-space/">Penguin Random House</a>
+            </article>
+
+            <article data-id="2001-book" data-type="books" data-year="1968" data-time="7"
+                     data-genre="Sci-Fi" data-author="Arthur C. Clarke">
+                <div class="poster">
+                    <img src="images/2001-book.jpg" alt="Cover of 2001: A Space Odyssey by Arthur C. Clarke" width="300" height="450">
+                    <span class="estimate"><svg class="icon" aria-hidden="true"><use href="#icon-clock"></use></svg>Chapter 7</span>
+                </div>
+                <h3><button class="open-title" type="button" aria-haspopup="dialog">2001: A Space Odyssey</button></h3>
+                <p class="meta"><svg class="icon" aria-hidden="true"><use href="#icon-books"></use></svg>Book <span>·</span> 1968</p>
+                <button class="bookmark" type="button" aria-label="Save 2001: A Space Odyssey to My List"><svg class="icon" aria-hidden="true"><use href="#icon-bookmark"></use></svg></button>
+                <p class="reason">If you picked this up for the space travel, give it until Heywood Floyd boards his flight. Nobody wants to explain why he’s in such a hurry to get to the Moon.</p>
+                <a class="credit" href="https://www.penguinrandomhouse.com/the-read-down/15-books-that-take-place-in-space/">Penguin Random House</a>
+            </article>
+
+            <article data-id="invisible-things-book" data-type="books" data-year="2022" data-time="1"
+                     data-genre="Satire" data-author="Mat Johnson">
+                <div class="poster">
+                    <img src="images/invisible-things-book.jpg" alt="Cover of Invisible Things by Mat Johnson" width="298" height="450">
+                    <span class="estimate"><svg class="icon" aria-hidden="true"><use href="#icon-clock"></use></svg>Chapter 1</span>
+                </div>
+                <h3><button class="open-title" type="button" aria-haspopup="dialog">Invisible Things</button></h3>
+                <p class="meta"><svg class="icon" aria-hidden="true"><use href="#icon-books"></use></svg>Book <span>·</span> 2022</p>
+                <button class="bookmark" type="button" aria-label="Save Invisible Things to My List"><svg class="icon" aria-hidden="true"><use href="#icon-bookmark"></use></svg></button>
+                <p class="reason">On a flight to Jupiter, sociologist Nalini has a whole crew of astronauts to study. Her private opinions of her coworkers are half the fun.</p>
+                <a class="credit" href="https://www.penguinrandomhouse.com/the-read-down/15-books-that-take-place-in-space/">Penguin Random House</a>
+            </article>
+
+            <article data-id="critical-mass-book" data-type="books" data-year="2023" data-time="2"
+                     data-genre="Techno-Thriller" data-author="Daniel Suarez">
+                <div class="poster">
+                    <img src="images/critical-mass-book.jpg" alt="Cover of Critical Mass by Daniel Suarez" width="298" height="450">
+                    <span class="estimate"><svg class="icon" aria-hidden="true"><use href="#icon-clock"></use></svg>Chapter 2</span>
+                </div>
+                <h3><button class="open-title" type="button" aria-haspopup="dialog">Critical Mass</button></h3>
+                <p class="meta"><svg class="icon" aria-hidden="true"><use href="#icon-books"></use></svg>Book <span>·</span> 2023</p>
+                <button class="bookmark" type="button" aria-label="Save Critical Mass to My List"><svg class="icon" aria-hidden="true"><use href="#icon-bookmark"></use></svg></button>
+                <p class="reason">Two miners are stranded on an asteroid. Their crew has until its next pass by Earth to build a ship that can bring them home.</p>
+                <a class="credit" href="https://www.penguinrandomhouse.com/the-read-down/15-books-that-take-place-in-space/">Penguin Random House</a>
+            </article>
+            </div>
+            <div id="empty" hidden>
+                <h3>No matches found</h3>
+                <p>Try a different title or change the pace filter.</p>
+                <button type="button" class="primary" id="reset">Clear filters</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap bottom">
+            <span>GetsGood &copy; 2026</span>
+            <button id="about" type="button" aria-haspopup="dialog">About the picks</button>
+            <a href="#top">Back to top ↑</a>
+        </div>
+    </footer>
+
+    <dialog id="details" aria-labelledby="title">
+        <form method="dialog"><button class="close" aria-label="Close details"><svg class="icon" aria-hidden="true"><use href="#icon-close"></use></svg></button></form>
+        <div class="info">
+            <div id="art"></div>
+            <div class="copy">
+                <p class="eyebrow" id="genre"></p>
+                <h2 id="title">Title details</h2>
+                <p id="author"></p>
+                <p class="answer"><svg class="icon" aria-hidden="true"><use href="#icon-clock"></use></svg><span id="answer"></span></p>
+                <p id="why"></p>
+                <button type="button" class="secondary" id="save"><svg class="icon" aria-hidden="true"><use href="#icon-bookmark"></use></svg><span>Add to My List</span></button>
+            </div>
+        </div>
+        <form id="entry">
+            <label for="value">When did it hook you?</label>
+            <div class="fields">
+                <span id="unit">Minute</span>
+                <input id="value" type="number" min="1" max="999999" step="1" required inputmode="numeric" aria-describedby="unit">
+                <button class="primary" type="submit">Save</button>
+                <button id="remove" type="button" hidden>Clear</button>
+            </div>
+            <p id="comparison" role="status"></p>
+        </form>
+    </dialog>
+    <dialog id="guide" aria-labelledby="guide-title">
+        <form method="dialog"><button class="close" aria-label="Close guide"><svg class="icon" aria-hidden="true"><use href="#icon-close"></use></svg></button></form>
+        <h2 id="guide-title">About the picks</h2>
+        <p>Ever heard “just give it a few more episodes”? These are my picks for how long to stick with a title before deciding. Open a cover for the moment I’d wait for, without a big spoiler.</p>
+        <p>The times are estimates. A quick start means the first two episodes, 45 minutes of play, 10 minutes of a movie, or the first two chapters. Anything later counts as a slow burn here.</p>
+        <p>Use the bookmark to keep a title in My List. You can also save when it clicked for you. Your estimates and list stay in this browser and don’t change the guide.</p>
+        <p>Posters come from TMDB, book covers from Penguin Random House, and game art and screenshots from Steam and Call of Duty. Each title links to its image source.</p>
+    </dialog>
+</body>
+</html>
